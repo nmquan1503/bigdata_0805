@@ -1,0 +1,8 @@
+pymysql
+pandas
+duckdb
+boto3
+schedule
+streamlit
+cryptography
+sqlalchemy
